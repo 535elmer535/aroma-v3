@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1,
+    "items": [
+      {
+        "product_id": 1,
+        "nombre": "Cafe Americano",
+        "cantidad": 2,
+        "precio_unit": 12,
+        "subtotal": 24
+      },
+      {
+        "product_id": 3,
+        "nombre": "Latte",
+        "cantidad": 1,
+        "precio_unit": 16,
+        "subtotal": 16
+      }
+    ],
+    "total": 40,
+    "estado": "pending",
+    "nota": "",
+    "creadoEn": "2026-05-21T20:43:15.142Z"
+  },
+  {
+    "id": 2,
+    "items": [
+      {
+        "product_id": 1,
+        "nombre": "Cafe Americano",
+        "cantidad": 2,
+        "precio_unit": 12,
+        "subtotal": 24
+      },
+      {
+        "product_id": 3,
+        "nombre": "Latte",
+        "cantidad": 1,
+        "precio_unit": 16,
+        "subtotal": 16
+      }
+    ],
+    "total": 40,
+    "estado": "pending",
+    "nota": "",
+    "creadoEn": "2026-05-26T18:50:19.653Z"
+  },
+  {
+    "id": 3,
+    "items": [
+      {
+        "product_id": 1,
+        "nombre": "Cafe Americano",
+        "cantidad": 2,
+        "precio_unit": 12,
+        "subtotal": 24
+      },
+      {
+        "product_id": 3,
+        "nombre": "Latte",
+        "cantidad": 1,
+        "precio_unit": 16,
+        "subtotal": 16
+      },
+      {
+        "product_id": 4,
+        "nombre": "Frappe Caramel",
+        "cantidad": 4,
+        "precio_unit": 11,
+        "subtotal": 44
+      }
+    ],
+    "total": 84,
+    "estado": "pending",
+    "nota": "",
+    "creadoEn": "2026-05-26T18:56:52.729Z"
+  },
+  {
+    "id": 4,
+    "items": [
+      {
+        "product_id": 1,
+        "nombre": "Cafe Americano",
+        "cantidad": 8,
+        "precio_unit": 12,
+        "subtotal": 96
+      },
+      {
+        "product_id": 2,
+        "nombre": "Cappuccino",
+        "cantidad": 5,
+        "precio_unit": 18,
+        "subtotal": 90
+      }
+    ],
+    "total": 186,
+    "estado": "pending",
+    "nota": "",
+    "creadoEn": "2026-05-27T01:53:33.196Z"
+  },
+  {
+    "id": 5,
+    "items": [
+      {
+        "product_id": 3,
+        "nombre": "Latte",
+        "cantidad": 7,
+        "precio_unit": 16,
+        "subtotal": 112
+      },
+      {
+        "product_id": 4,
+        "nombre": "Frappe Caramel",
+        "cantidad": 3,
+        "precio_unit": 22,
+        "subtotal": 66
+      },
+      {
+        "product_id": 2,
+        "nombre": "Cappuccino",
+        "cantidad": 1,
+        "precio_unit": 18,
+        "subtotal": 18
+      }
+    ],
+    "total": 196,
+    "estado": "pending",
+    "nota": "",
+    "creadoEn": "2026-06-02T19:16:27.563Z"
+  }
+]

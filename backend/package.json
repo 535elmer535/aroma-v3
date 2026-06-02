@@ -1,0 +1,23 @@
+{
+  "name": "aroma-backend",
+  "version": "1.0.0",
+  "description": "API del backend de Cafeteria Aroma",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "joi": "^17.9.0",
+    "join": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

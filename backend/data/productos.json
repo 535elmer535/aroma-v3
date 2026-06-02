@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Cafe Americano",
+    "descripcion": "Espresso suave con agua caliente, perfecto para empezar el dia.",
+    "precio": 12,
+    "categoria": "Cafe",
+    "imagen": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80",
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "nombre": "Cappuccino",
+    "descripcion": "Espresso con leche vaporizada y espuma cremosa.",
+    "precio": 18,
+    "categoria": "Cafe",
+    "imagen": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&q=80",
+    "disponible": true
+  },
+  {
+    "id": 3,
+    "nombre": "Latte",
+    "descripcion": "Espresso suave con abundante leche caliente.",
+    "precio": 16,
+    "categoria": "Cafe",
+    "imagen": "https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400&q=80",
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "nombre": "Frappe Caramel",
+    "descripcion": "Cafe frio batido con caramelo y crema chantilly.",
+    "precio": 22,
+    "categoria": "Frio",
+    "imagen": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80",
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "nombre": "Mocha",
+    "descripcion": "Espresso con chocolate y leche vaporizada.",
+    "precio": 20,
+    "categoria": "Cafe",
+    "imagen": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&q=80",
+    "disponible": true
+  },
+  {
+    "id": 6,
+    "nombre": "Te Verde",
+    "descripcion": "Te verde japones, relajante y antioxidante.",
+    "precio": 8,
+    "categoria": "Te",
+    "imagen": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80",
+    "disponible": true
+  }
+]
