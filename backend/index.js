@@ -6,14 +6,22 @@ const productosRouter = require("./routes/productos");
 const pedidosRouter = require("./routes/pedidos");
 const app = express();
 const PORT = process.env.PORT || 3000;
+
 // ── CORS ─────────────────────────────────────────────────────────
+const allowedOrigins = [
+  "http://localhost:5500",
+  "http://127.0.0.1:5500",
+  process.env.CORS_ORIGIN,
+].filter(Boolean);
+
 app.use(
   cors({
-    origin: process.env.CORS_ORIGIN || "*",
+    origin: allowedOrigins,
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type"],
   }),
 );
+
 // ── MIDDLEWARE ───────────────────────────────────────────────────
 app.use(express.json());
 // Logging solo en desarrollo
